@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday &#127874;&#128150;</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Google Fonts: luxury display + elegant body typefaces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Dancing+Script:wght@600;700&family=Manrope:wght@500;600;700;800&family=Poppins:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet (kept separate, never inline) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="main-page-body">
+
+  <!-- Ambient animated background: blobs, hearts, sparkles, particles, petals, rays -->
+  <div class="ambient-bg" id="ambientBg" aria-hidden="true">
+    <div class="gradient-orbit orbit-1"></div>
+    <div class="gradient-orbit orbit-2"></div>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <div class="light-ray r1"></div>
+    <div class="light-ray r2"></div>
+  </div>
+
+  <main class="page-wrapper main-page">
+
+    <!-- Top title with faded ghost repeats behind it, Pinterest-template style -->
+    <header class="title-stack parallax-item" data-depth="0.035">
+      <span class="ghost-word g1">BIRTHDAY</span>
+      <span class="ghost-word g2">BIRTHDAY</span>
+      <span class="ghost-word g3">BIRTHDAY</span>
+      <span class="ghost-word g4">BIRTHDAY</span>
+      <div class="title-sparkles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <h1 class="main-title" id="birthdayTitle" aria-label="Happy Birthday">
+        <span data-word="HAPPY">HAPPY</span>
+        <span data-word="BIRTHDAY">BIRTHDAY</span>
+      </h1>
+    </header>
+
+    <section class="memory-stage" aria-label="Birthday greeting and memories">
+      <figure class="photo-card photo-one parallax-item" data-depth="0.055">
+        <img class="memory-visual memory-visual-one" src="assets/images/photo1.jpg" alt="Birthday memory photo 1" />
+        <figcaption>sweetest moments</figcaption>
+      </figure>
+
+      <figure class="photo-card photo-two parallax-item" data-depth="0.045">
+        <img class="memory-visual memory-visual-two" src="assets/images/photo2.jpg" alt="Birthday memory photo 2" />
+        <figcaption>golden smiles</figcaption>
+      </figure>
+
+      <!-- Center glassmorphism card, styled like a premium Instagram post -->
+      <article class="card parallax-item" data-depth="0.025">
+        <div class="card-header">
+          <div class="card-author">
+            <div class="avatar emoji-float">&#127874;</div>
+            <div>
+              <div class="author-name">For You</div>
+              <div class="author-sub">Just now</div>
+            </div>
+          </div>
+          <span class="card-menu">...</span>
+        </div>
+
+        <div class="card-image-strip">
+          <div class="card-feature-content">
+            <div class="card-feature-image-wrap">
+              <span class="feature-sparkle fs-1"></span>
+              <span class="feature-sparkle fs-2"></span>
+              <span class="feature-sparkle fs-3"></span>
+              <span class="feature-heart fh-1">&#9825;</span>
+              <span class="feature-heart fh-2">&#9825;</span>
+              <img class="card-feature-image" src="assets/images/diya-birthday.jpg" alt="Birthday surprise for Diya" />
+            </div>
+            <div class="card-feature-text">
+              <span>For</span>
+              <strong>DIYA</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <span class="icon heart emoji-float" id="likeIcon">&#129293;</span>
+          <span class="icon emoji-float">&#128172;</span>
+          <span class="icon emoji-float">&#9992;&#65039;</span>
+        </div>
+
+        <div class="card-body">
+          <div class="card-message">
+            <p><strong>Happy Birthday to the most wonderful best friend! &#127881;&#127874;&#10084;&#65039;</strong></p>
+            <p>You are a very special friend, and I'm so lucky to have you in my life. Thank you for always being there and for making every moment brighter.</p>
+            <p><strong>You deserve all the happiness, success, love, and joy in the world.</strong></p>
+            <p>Wishing you endless happiness, beautiful memories, and may all your dreams come true.</p>
+            <p>May this new year of your life be filled with unforgettable moments, endless smiles, and countless blessings.</p>
+            <p><strong>Have the best birthday ever! Stay happy and keep shining always! &#128150;&#10024;</strong></p>
+          </div>
+        </div>
+      </article>
+
+      <figure class="photo-card photo-three parallax-item" data-depth="0.06">
+        <img class="memory-visual memory-visual-three" src="assets/images/photo3.jpg" alt="Birthday memory photo 3" />
+        <figcaption>forever favorite</figcaption>
+      </figure>
+    </section>
+
+    <footer class="site-footer">
+      Made with &#10084;&#65039; Especially for You
+    </footer>
+  </main>
+
+  <!-- Floating music control -->
+  <div class="music-player" id="musicPlayer">
+    <button class="music-btn" id="musicBtn" type="button" aria-label="Play or pause background music" data-tooltip="Play birthday music">
+      <span class="music-icon" id="musicIcon">&#127925;</span>
+    </button>
+    <label class="volume-control" for="volumeSlider">
+      <span>Volume</span>
+      <input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="0.55" aria-label="Music volume" />
+    </label>
+  </div>
+
+  <!-- Background music. Add your own file at assets/music/birthday.mp3 -->
+  <audio id="bgMusic" src="assets/music/birthday.mp3" loop preload="auto"></audio>
+
+  <!-- JavaScript (kept separate, never inline) -->
+  <script src="script.js"></script>
+</body>
+</html>
